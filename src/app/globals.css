@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*:root {*/
+/*  --background: #ffffff;*/
+/*  --foreground: #171717;*/
+/*}*/
+
+/*!*@theme inline {*!*/
+/*!*  --color-background: var(--background);*!*/
+/*!*  --color-foreground: var(--foreground);*!*/
+/*!*  --font-sans: var(--font-geist-sans);*!*/
+/*!*  --font-mono: var(--font-geist-mono);*!*/
+/*!*}*!*/
+
+/*@media (prefers-color-scheme: dark) {*/
+/*  :root {*/
+/*    --background: #0a0a0a;*/
+/*    --foreground: #ededed;*/
+/*  }*/
+/*}*/
+
+
+
+/*===================================================================================*/
+
+
+
+body::-webkit-scrollbar {
+  width: 6px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #b5b5b5;
+}
+
+body::-webkit-scrollbar-thumb {
+  border-radius: 20px;
+
+  background: #1b344d !important;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/*//////////////////////!**!*/
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/ttf/Vazirmatn-Regular.ttf');
+  /*font-display: swap;*/
+}
+
+@font-face {
+  /*font-family: 'Vazirmatn Bold';*/
+  src: url('/fonts/ttf/Vazirmatn-Bold.ttf');
+  /*font-display: swap;*/
+}
+
+@font-face {
+  font-family: 'Vazirmatn Light';
+  src: url('/fonts/ttf/Vazirmatn-Light.ttf');
+  /*font-display: swap;*/
+}
+body {
+  direction: rtl ;
+
+  font-family: 'Vazirmatn' !important;
+
+}
+
